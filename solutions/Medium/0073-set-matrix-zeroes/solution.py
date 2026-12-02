@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Hash Table, Matrix
 # Link     : https://leetcode.com/problems/set-matrix-zeroes/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12296000 (beats 0%)
+# Runtime  : 371 ms (beats 11%)
+# Memory   : 16228000 (beats 5%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
