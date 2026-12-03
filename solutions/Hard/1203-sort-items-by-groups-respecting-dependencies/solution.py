@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph
 # Link     : https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
-# Runtime  : 124 ms (beats 21%)
-# Memory   : 37040000 (beats 7%)
+# Runtime  : 0 ms (beats 0%)
+# Memory   : 12236000 (beats 0%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
