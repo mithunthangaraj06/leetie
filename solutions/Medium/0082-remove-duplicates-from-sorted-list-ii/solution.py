@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Linked List, Two Pointers
 # Link     : https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/
-# Runtime  : 2 ms (beats 66%)
-# Memory   : 12296000 (beats 68%)
+# Runtime  : 1 ms (beats 82%)
+# Memory   : 12328000 (beats 42%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
