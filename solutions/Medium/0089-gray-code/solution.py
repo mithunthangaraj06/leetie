@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Math, Backtracking, Bit Manipulation
 # Link     : https://leetcode.com/problems/gray-code/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12176000 (beats 0%)
+# Runtime  : 6 ms (beats 92%)
+# Memory   : 20628000 (beats 27%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
