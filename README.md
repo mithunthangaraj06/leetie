@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 15 Solved
+## Progress Summary: 16 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -11,6 +11,7 @@
 | remove-duplicates-from-sorted-array-ii | Remove Duplicates from Sorted Array II | Medium | python | [Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Solution](./solutions/Medium/0080-remove-duplicates-from-sorted-array-ii/solution.py) |
 | remove-duplicates-from-sorted-list | Remove Duplicates from Sorted List | Easy | python | [Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [Solution](./solutions/Easy/0083-remove-duplicates-from-sorted-list/solution.py) |
 | remove-duplicates-from-sorted-list-ii | Remove Duplicates from Sorted List II | Medium | python | [Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | [Solution](./solutions/Medium/0082-remove-duplicates-from-sorted-list-ii/solution.py) |
+| resulting-string-after-adjacent-removals | Resulting String After Adjacent Removals | Medium | python | [Problem](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Solution](./solutions/Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
 | sqrtx | 69. Sqrtx | Easy | python3 | [Problem](https://leetcode.com/problems/sqrtx/) | [Solution](./solutions/Easy/0069-sqrtx/solution.py) |
 | set-matrix-zeroes | 73. Set Matrix Zeroes | Medium | python3 | [Problem](https://leetcode.com/problems/set-matrix-zeroes/) | [Solution](./solutions/Medium/0073-set-matrix-zeroes/solution.py) |
 | search-a-2d-matrix | 74. Search A 2d Matrix | Medium | python3 | [Problem](https://leetcode.com/problems/search-a-2d-matrix/) | [Solution](./solutions/Medium/0074-search-a-2d-matrix/solution.py) |
