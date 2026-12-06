@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 19 Solved
+## Progress Summary: 20 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -24,4 +24,5 @@
 | sort-items-by-groups-respecting-dependencies | Sort Items by Groups Respecting Dependencies | Hard | python | [Problem](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Solution](./solutions/Hard/1203-sort-items-by-groups-respecting-dependencies/solution.py) |
 | sqrtx | 69. Sqrtx | Easy | python3 | [Problem](https://leetcode.com/problems/sqrtx/) | [Solution](./solutions/Easy/0069-sqrtx/solution.py) |
 | subsets | 78. Subsets | Medium | python3 | [Problem](https://leetcode.com/problems/subsets/) | [Solution](./solutions/Medium/0078-subsets/solution.py) |
+| valid-arrangement-of-pairs | Valid Arrangement of Pairs | Hard | python | [Problem](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Solution](./solutions/Hard/2097-valid-arrangement-of-pairs/solution.py) |
 | word-search | Word Search | Medium | python | [Problem](https://leetcode.com/problems/word-search/) | [Solution](./solutions/Medium/0079-word-search/solution.py) |
