@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Two Pointers, Sorting, Quicksort, Bubble Sort
 # Link     : https://leetcode.com/problems/sort-colors/
-# Runtime  : 1 ms (beats 25%)
-# Memory   : 12120000 (beats 56%)
+# Runtime  : 0 ms (beats 100%)
+# Memory   : 12008000 (beats 82%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
