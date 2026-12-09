@@ -4,7 +4,7 @@
 # Tags     : Array, Two Pointers, Sorting, Quicksort, Bubble Sort
 # Link     : https://leetcode.com/problems/sort-colors/
 # Runtime  : 0 ms (beats 100%)
-# Memory   : 12264000 (beats 28%)
+# Memory   : 11796000 (beats 100%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
