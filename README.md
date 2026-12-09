@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 24 Solved
+## Progress Summary: 25 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -14,6 +14,7 @@
 | find-the-largest-almost-missing-integer | 3471. Find The Largest Almost Missing Integer | Easy | python3 | [Problem](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | [Solution](./solutions/Easy/3471-find-the-largest-almost-missing-integer/solution.py) |
 | first-matching-character-from-both-ends | First Matching Character From Both Ends | Easy | python | [Problem](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Solution](./solutions/Easy/3884-first-matching-character-from-both-ends/solution.py) |
 | gray-code | Gray Code | Medium | python | [Problem](https://leetcode.com/problems/gray-code/) | [Solution](./solutions/Medium/0089-gray-code/solution.py) |
+| match-substring-after-replacement | Match Substring After Replacement | Hard | python | [Problem](https://leetcode.com/problems/match-substring-after-replacement/) | [Solution](./solutions/Hard/2301-match-substring-after-replacement/solution.py) |
 | merge-sorted-array | Merge Sorted Array | Easy | python | [Problem](https://leetcode.com/problems/merge-sorted-array/) | [Solution](./solutions/Easy/0088-merge-sorted-array/solution.py) |
 | minimum-number-of-food-buckets-to-feed-the-hamsters | Minimum Number of Food Buckets to Feed the Hamsters | Medium | python | [Problem](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Solution](./solutions/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
 | remove-duplicates-from-sorted-array-ii | Remove Duplicates from Sorted Array II | Medium | python | [Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Solution](./solutions/Medium/0080-remove-duplicates-from-sorted-array-ii/solution.py) |
