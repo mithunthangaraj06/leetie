@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 30 Solved
+## Progress Summary: 31 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -25,14 +25,15 @@
 | restore-ip-addresses | Restore IP Addresses | Medium | python | [Problem](https://leetcode.com/problems/restore-ip-addresses/) | [Solution](./solutions/Medium/0093-restore-ip-addresses/solution.py) |
 | resulting-string-after-adjacent-removals | Resulting String After Adjacent Removals | Medium | python | [Problem](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Solution](./solutions/Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
 | reverse-linked-list-ii | Reverse Linked List II | Medium | python | [Problem](https://leetcode.com/problems/reverse-linked-list-ii/) | [Solution](./solutions/Medium/0092-reverse-linked-list-ii/solution.py) |
+| set-matrix-zeroes | 73. Set Matrix Zeroes | Medium | python3 | [Problem](https://leetcode.com/problems/set-matrix-zeroes/) | [Solution](./solutions/Medium/0073-set-matrix-zeroes/solution.py) |
 | search-a-2d-matrix | 74. Search A 2d Matrix | Medium | python3 | [Problem](https://leetcode.com/problems/search-a-2d-matrix/) | [Solution](./solutions/Medium/0074-search-a-2d-matrix/solution.py) |
 | search-in-rotated-sorted-array-ii | Search in Rotated Sorted Array II | Medium | python | [Problem](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | [Solution](./solutions/Medium/0081-search-in-rotated-sorted-array-ii/solution.py) |
-| set-matrix-zeroes | 73. Set Matrix Zeroes | Medium | python3 | [Problem](https://leetcode.com/problems/set-matrix-zeroes/) | [Solution](./solutions/Medium/0073-set-matrix-zeroes/solution.py) |
 | smallest-string-with-swaps | Smallest String With Swaps | Medium | python | [Problem](https://leetcode.com/problems/smallest-string-with-swaps/) | [Solution](./solutions/Medium/1202-smallest-string-with-swaps/solution.py) |
 | sort-colors | Sort Colors | Medium | python | [Problem](https://leetcode.com/problems/sort-colors/) | [Solution](./solutions/Medium/0075-sort-colors/solution.py) |
 | sort-items-by-groups-respecting-dependencies | Sort Items by Groups Respecting Dependencies | Hard | python | [Problem](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Solution](./solutions/Hard/1203-sort-items-by-groups-respecting-dependencies/solution.py) |
 | sqrtx | 69. Sqrtx | Easy | python3 | [Problem](https://leetcode.com/problems/sqrtx/) | [Solution](./solutions/Easy/0069-sqrtx/solution.py) |
 | subsets | 78. Subsets | Medium | python3 | [Problem](https://leetcode.com/problems/subsets/) | [Solution](./solutions/Medium/0078-subsets/solution.py) |
 | subsets-ii | Subsets II | Medium | python | [Problem](https://leetcode.com/problems/subsets-ii/) | [Solution](./solutions/Medium/0090-subsets-ii/solution.py) |
+| unique-binary-search-trees | Unique Binary Search Trees | Medium | python | [Problem](https://leetcode.com/problems/unique-binary-search-trees/) | [Solution](./solutions/Medium/0096-unique-binary-search-trees/solution.py) |
 | valid-arrangement-of-pairs | Valid Arrangement of Pairs | Hard | python | [Problem](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Solution](./solutions/Hard/2097-valid-arrangement-of-pairs/solution.py) |
 | word-search | Word Search | Medium | python | [Problem](https://leetcode.com/problems/word-search/) | [Solution](./solutions/Medium/0079-word-search/solution.py) |
