@@ -4,7 +4,7 @@
 # Tags     : Tree, Depth-First Search, Breadth-First Search, Binary Tree
 # Link     : https://leetcode.com/problems/maximum-depth-of-binary-tree/
 # Runtime  : 12 ms (beats 54%)
-# Memory   : 24684000 (beats 76%)
+# Memory   : 24668000 (beats 76%)
 # Language : python
 # Copyright: (c) 2026 mithunthangaraj06. All rights reserved.
 # Synced by: leetie
