@@ -2,20 +2,21 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 32 Solved
+## Progress Summary: 33 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
 | add-binary | 67. Add Binary | Easy | python3 | [Problem](https://leetcode.com/problems/add-binary/) | [Solution](./solutions/Easy/0067-add-binary/solution.py) |
 | combinations | 77. Combinations | Medium | python3 | [Problem](https://leetcode.com/problems/combinations/) | [Solution](./solutions/Medium/0077-combinations/solution.py) |
+| cinema-seat-allocation | 1386. Cinema Seat Allocation | Medium | python3 | [Problem](https://leetcode.com/problems/cinema-seat-allocation/) | [Solution](./solutions/Medium/1386-cinema-seat-allocation/solution.py) |
 | decode-ways | Decode Ways | Medium | python | [Problem](https://leetcode.com/problems/decode-ways/) | [Solution](./solutions/Medium/0091-decode-ways/solution.py) |
 | edit-distance | 72. Edit Distance | Medium | python3 | [Problem](https://leetcode.com/problems/edit-distance/) | [Solution](./solutions/Medium/0072-edit-distance/solution.py) |
-| cinema-seat-allocation | 1386. Cinema Seat Allocation | Medium | python3 | [Problem](https://leetcode.com/problems/cinema-seat-allocation/) | [Solution](./solutions/Medium/1386-cinema-seat-allocation/solution.py) |
 | find-the-largest-almost-missing-integer | 3471. Find The Largest Almost Missing Integer | Easy | python3 | [Problem](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | [Solution](./solutions/Easy/3471-find-the-largest-almost-missing-integer/solution.py) |
 | first-matching-character-from-both-ends | First Matching Character From Both Ends | Easy | python | [Problem](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Solution](./solutions/Easy/3884-first-matching-character-from-both-ends/solution.py) |
 | gray-code | Gray Code | Medium | python | [Problem](https://leetcode.com/problems/gray-code/) | [Solution](./solutions/Medium/0089-gray-code/solution.py) |
 | interleaving-string | Interleaving String | Medium | python | [Problem](https://leetcode.com/problems/interleaving-string/) | [Solution](./solutions/Medium/0097-interleaving-string/solution.py) |
 | match-substring-after-replacement | Match Substring After Replacement | Hard | python | [Problem](https://leetcode.com/problems/match-substring-after-replacement/) | [Solution](./solutions/Hard/2301-match-substring-after-replacement/solution.py) |
+| maximum-depth-of-binary-tree | Maximum Depth of Binary Tree | Easy | python | [Problem](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Solution](./solutions/Easy/0104-maximum-depth-of-binary-tree/solution.py) |
 | maximum-product-of-three-elements-after-one-replacement | Maximum Product of Three Elements After One Replacement | Medium | python | [Problem](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Solution](./solutions/Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.py) |
 | merge-sorted-array | Merge Sorted Array | Easy | python | [Problem](https://leetcode.com/problems/merge-sorted-array/) | [Solution](./solutions/Easy/0088-merge-sorted-array/solution.py) |
 | minimum-number-of-food-buckets-to-feed-the-hamsters | Minimum Number of Food Buckets to Feed the Hamsters | Medium | python | [Problem](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Solution](./solutions/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
