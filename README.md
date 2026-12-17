@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 33 Solved
+## Progress Summary: 34 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -15,6 +15,7 @@
 | first-matching-character-from-both-ends | First Matching Character From Both Ends | Easy | python | [Problem](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Solution](./solutions/Easy/3884-first-matching-character-from-both-ends/solution.py) |
 | gray-code | Gray Code | Medium | python | [Problem](https://leetcode.com/problems/gray-code/) | [Solution](./solutions/Medium/0089-gray-code/solution.py) |
 | interleaving-string | Interleaving String | Medium | python | [Problem](https://leetcode.com/problems/interleaving-string/) | [Solution](./solutions/Medium/0097-interleaving-string/solution.py) |
+| longest-arithmetic-sequence-after-changing-at-most-one-element | Longest Arithmetic Sequence After Changing At Most One Element | Medium | python | [Problem](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | [Solution](./solutions/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) |
 | match-substring-after-replacement | Match Substring After Replacement | Hard | python | [Problem](https://leetcode.com/problems/match-substring-after-replacement/) | [Solution](./solutions/Hard/2301-match-substring-after-replacement/solution.py) |
 | maximum-depth-of-binary-tree | Maximum Depth of Binary Tree | Easy | python | [Problem](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Solution](./solutions/Easy/0104-maximum-depth-of-binary-tree/solution.py) |
 | maximum-product-of-three-elements-after-one-replacement | Maximum Product of Three Elements After One Replacement | Medium | python | [Problem](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Solution](./solutions/Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.py) |
